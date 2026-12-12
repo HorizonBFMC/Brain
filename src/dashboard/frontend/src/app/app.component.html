@@ -36,8 +36,10 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE. -->
   <!-- Password Modal Content -->
   <div class="custom-modal-content">
     <h2>Please enter the password</h2>
-    <input type="password" [(ngModel)]="enteredPassword" placeholder="Enter password">
+    <input type="password" [(ngModel)]="enteredPassword" placeholder="Enter password"
+           (ngModelChange)="passwordError = false" (keyup.enter)="submitPassword()">
     <button (click)="submitPassword()">Submit</button>
+    <p *ngIf="passwordError" class="password-error">Parolă greșită</p>
   </div>
 </div>
 
