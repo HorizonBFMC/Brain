@@ -56,6 +56,7 @@ from src.dashboard.components.calibration import Calibration
 from src.dashboard.components.wifi import WifiManager
 from src.dashboard.components.updates import UpdateManager
 from src.dashboard.components.firmware import FirmwareManager
+from src.dashboard.components.datalogs import DatalogManager
 
 import src.utils.messages.allMessages as allMessages
 from src.utils.logConfig import get_logger
@@ -122,6 +123,7 @@ class processDashboard(WorkerProcess):
         self.wifi = None
         self.updates = None
         self.firmware = None
+        self.datalogs = None
 
         # initialize message handling
         self._initialize_messages()
@@ -252,6 +254,15 @@ class processDashboard(WorkerProcess):
         @self.app.route('/api/serial/status', methods=['GET'])
         def api_serial_status():
             return jsonify({'success': True, 'connected': self.serialConnected})
+
+        # DataLogger runs
+        @self.app.route('/api/datalogs', methods=['GET'])
+        def api_list_datalogs():
+            return self.datalogs.handle_list()
+
+        @self.app.route('/api/datalogs/<run>/download', methods=['GET'])
+        def api_download_datalog(run):
+            return self.datalogs.handle_download(run)
         
         # Codebase Update Management
         @self.app.route('/api/update/check', methods=['GET'])
@@ -447,6 +458,7 @@ class processDashboard(WorkerProcess):
         self.wifi = WifiManager(repo_path)
         self.updates = UpdateManager(repo_path)
         self.firmware = FirmwareManager(repo_path)
+        self.datalogs = DatalogManager(repo_path)
 
         self._setup_websocket_handlers()
         self._setup_rest_routes()

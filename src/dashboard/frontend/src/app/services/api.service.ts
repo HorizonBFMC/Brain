@@ -53,6 +53,19 @@ export interface WifiOperationResponse {
     error?: string;
 }
 
+export interface DatalogRun {
+    name: string;          // e.g. 20261210_200559
+    files: string[];
+    size_bytes: number;
+    modified: number;      // unix seconds
+}
+
+export interface DatalogListResponse {
+    success: boolean;
+    runs?: DatalogRun[];
+    error?: string;
+}
+
 export interface TableResponse {
     success: boolean;
     data?: any;
@@ -255,6 +268,15 @@ export class ApiService {
     private baseUrl = `http://${window.location.hostname}:5005`;
 
     constructor(private http: HttpClient) { }
+
+    // DataLogger runs
+    getDatalogs(): Observable<DatalogListResponse> {
+        return this.http.get<DatalogListResponse>(`${this.baseUrl}/api/datalogs`);
+    }
+
+    datalogDownloadUrl(run: string): string {
+        return `${this.baseUrl}/api/datalogs/${encodeURIComponent(run)}/download`;
+    }
 
     // WiFi Management
     getWifiList(): Observable<WifiListResponse> {

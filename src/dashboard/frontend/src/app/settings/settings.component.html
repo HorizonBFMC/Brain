@@ -57,6 +57,25 @@
             </div>
           </div>
 
+          <!-- DataLogger runs -->
+          <div class="subsection">
+            <div class="section-header">
+              <h3>Data Logs</h3>
+              <button *ngIf="!showDatalogs" class="btn-primary" (click)="showDatalogs = true">
+                Open
+              </button>
+              <button *ngIf="showDatalogs" class="btn-secondary" (click)="showDatalogs = false">
+                Close
+              </button>
+            </div>
+            <app-datalogs-settings *ngIf="showDatalogs"></app-datalogs-settings>
+
+            <!-- Info when closed -->
+            <div *ngIf="!showDatalogs" class="calibration-info">
+              <p>Download the CSV files recorded by DataLogger.</p>
+            </div>
+          </div>
+
           <!-- Software & Firmware Updates -->
           <div class="subsection">
             <div class="section-header">
