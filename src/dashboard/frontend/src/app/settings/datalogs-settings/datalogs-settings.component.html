@@ -1,0 +1,20 @@
+<div class="datalogs">
+  <div class="toolbar">
+    <button class="btn-secondary" (click)="refresh()" [disabled]="loading">Reîncarcă</button>
+  </div>
+
+  <p *ngIf="loading">Se încarcă...</p>
+  <p *ngIf="error" class="error">{{ error }}</p>
+  <p *ngIf="!loading && !error && runs.length === 0">Nu există log-uri încă.</p>
+
+  <ul *ngIf="runs.length > 0">
+    <li *ngFor="let run of runs; let first = first">
+      <div class="info">
+        <span class="name">{{ label(run.name) }}</span>
+        <span class="tag" *ngIf="first">ultimul (poate fi în curs)</span>
+        <span class="meta">{{ run.files.length }} fișiere · {{ size(run.size_bytes) }}</span>
+      </div>
+      <button class="btn-primary" (click)="download(run)">Descarcă</button>
+    </li>
+  </ul>
+</div>

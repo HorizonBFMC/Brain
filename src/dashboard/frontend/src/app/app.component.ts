@@ -58,6 +58,7 @@ export class AppComponent implements OnDestroy {
   correctPassword = ''; // md5 hash of the password, loaded from assets/dashboard-password.json
     
   passwordLoaded = false; // NEW: true after we tried to read assets/dashboard-password.json
+  passwordError = false; // NEW: shows "Parolă greșită" under the password input
 
   enteredPassword = ''; // User input password
 
@@ -192,7 +193,9 @@ export class AppComponent implements OnDestroy {
 
     if (!this.passwordLoaded) { return; }
 
-    if (this.correctPassword === '' && this.enteredPassword === this.correctPassword) {
+    // No password file -> old behaviour: empty password opens, with the "set a password" alert.
+    if (this.correctPassword === '' && this.enteredPassword === '') {
+      this.passwordError = false;
       this.showAlert = true;
       this.webSocketService.sendMessageToFlask(`{"Name": "SessionAccess"}`);
       return;
@@ -200,8 +203,11 @@ export class AppComponent implements OnDestroy {
 
     const enteredPasswordHash = CryptoJS.MD5(this.enteredPassword).toString();
     if (enteredPasswordHash === this.correctPassword) {
+      this.passwordError = false;
       this.showAlert = false;
       this.webSocketService.sendMessageToFlask(`{"Name": "SessionAccess"}`);
+    } else {
+      this.passwordError = true; // NEW: wrong password
     }
   }
 

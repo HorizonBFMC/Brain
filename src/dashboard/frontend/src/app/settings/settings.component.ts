@@ -4,11 +4,12 @@ import { CalibrationComponent, CalibrationStep } from './calibration/calibration
 import { WifiSettingsComponent } from './wifi-settings/wifi-settings.component';
 import { UpdateSettingsComponent } from './update-settings/update-settings.component';
 import { LocalFirmwareSettingsComponent } from './local-firmware-settings/local-firmware-settings.component';
+import { DatalogsSettingsComponent } from './datalogs-settings/datalogs-settings.component';
 
 @Component({
   selector: 'app-settings',
   standalone: true,
-  imports: [CommonModule, CalibrationComponent, WifiSettingsComponent, UpdateSettingsComponent, LocalFirmwareSettingsComponent],
+  imports: [CommonModule, CalibrationComponent, WifiSettingsComponent, UpdateSettingsComponent, LocalFirmwareSettingsComponent, DatalogsSettingsComponent],
   templateUrl: './settings.component.html',
   styleUrls: ['./settings.component.css']
 })
@@ -23,6 +24,9 @@ export class SettingsComponent implements OnChanges, OnDestroy {
 
   // WiFi settings state
   showWifiSettings: boolean = false;
+
+  // DataLogger runs state
+  showDatalogs: boolean = false;
 
   // Update settings state
   showUpdateSettings: boolean = false;
@@ -46,6 +50,7 @@ export class SettingsComponent implements OnChanges, OnDestroy {
     // Close any open tabs/sections
     this.showCalibration = false;
     this.showWifiSettings = false;
+    this.showDatalogs = false;
     this.showUpdateSettings = false;
     this.showLocalFirmwareSettings = false;
     this.requestCalibrationExit = false;
