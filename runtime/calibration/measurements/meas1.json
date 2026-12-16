@@ -1,0 +1,263 @@
+{
+  "schemaVersion": 2,
+  "id": "meas1",
+  "name": "meas1",
+  "savedAt": "2026-12-16T19:11:33+02:00",
+  "calibrationMode": "basic",
+  "modeLabel": "1D cubic spline",
+  "measurementMode": "manual",
+  "measurementModeLabel": "Manual measurements",
+  "useDummyData": false,
+  "commands": {
+    "left": [
+      {
+        "desiredSpeed": 500,
+        "desiredSteer": 5.0,
+        "time": 20,
+        "actualSpeed": 646.8288543789904,
+        "actualSteer": 4.0313523349002764,
+        "actualSpeedPWM": "1321",
+        "actualSteerPWM": "1428"
+      },
+      {
+        "desiredSpeed": 400,
+        "desiredSteer": 10.0,
+        "time": 25,
+        "actualSpeed": 468.1892439201458,
+        "actualSteer": 8.085058371513137,
+        "actualSpeedPWM": "1339",
+        "actualSteerPWM": "1356"
+      },
+      {
+        "desiredSpeed": 300,
+        "desiredSteer": 15.0,
+        "time": 30,
+        "actualSpeed": 401.05192374667206,
+        "actualSteer": 11.862105851631126,
+        "actualSpeedPWM": "1347",
+        "actualSteerPWM": "1285"
+      },
+      {
+        "desiredSpeed": 200,
+        "desiredSteer": 20.0,
+        "time": 35,
+        "actualSpeed": 229.79911301844228,
+        "actualSteer": 16.135150148043664,
+        "actualSpeedPWM": "1371",
+        "actualSteerPWM": "1154"
+      },
+      {
+        "desiredSpeed": 100,
+        "desiredSteer": 23.2,
+        "time": 40,
+        "actualSpeed": 129.53937423761295,
+        "actualSteer": 17.13767586233053,
+        "actualSpeedPWM": "1389",
+        "actualSteerPWM": "1154"
+      },
+      {
+        "desiredSpeed": 100,
+        "desiredSteer": 25.0,
+        "time": 40,
+        "actualSpeed": 125.96221818229937,
+        "actualSteer": 18.21555235610617,
+        "actualSpeedPWM": "1389",
+        "actualSteerPWM": "1154"
+      },
+      {
+        "desiredSpeed": 100,
+        "desiredSteer": 27.2,
+        "time": 40,
+        "actualSpeed": 131.58007453944316,
+        "actualSteer": 15.251756007732293,
+        "actualSpeedPWM": "1389",
+        "actualSteerPWM": "1154"
+      }
+    ],
+    "right": [
+      {
+        "desiredSpeed": 500,
+        "desiredSteer": 5.0,
+        "time": 20,
+        "actualSpeed": 668.6985856912657,
+        "actualSteer": 0.831961890460202,
+        "actualSpeedPWM": "1321",
+        "actualSteerPWM": "1600"
+      },
+      {
+        "desiredSpeed": 400,
+        "desiredSteer": 10.0,
+        "time": 25,
+        "actualSpeed": 472.98615983426595,
+        "actualSteer": 5.5867683549777185,
+        "actualSpeedPWM": "1339",
+        "actualSteerPWM": "1700"
+      },
+      {
+        "desiredSpeed": 300,
+        "desiredSteer": 15.0,
+        "time": 30,
+        "actualSpeed": 404.72420760058117,
+        "actualSteer": 10.572970044390175,
+        "actualSpeedPWM": "1347",
+        "actualSteerPWM": "1800"
+      },
+      {
+        "desiredSpeed": 200,
+        "desiredSteer": 20.0,
+        "time": 35,
+        "actualSpeed": 225.15382011338937,
+        "actualSteer": 14.759511843669252,
+        "actualSpeedPWM": "1371",
+        "actualSteerPWM": "1914"
+      },
+      {
+        "desiredSpeed": 100,
+        "desiredSteer": 23.2,
+        "time": 40,
+        "actualSpeed": 124.20522357261024,
+        "actualSteer": 15.515036856049601,
+        "actualSpeedPWM": "1389",
+        "actualSteerPWM": "1914"
+      },
+      {
+        "desiredSpeed": 100,
+        "desiredSteer": 25.0,
+        "time": 40,
+        "actualSpeed": 130.85471457654626,
+        "actualSteer": 13.184602758471085,
+        "actualSpeedPWM": "1389",
+        "actualSteerPWM": "1914"
+      },
+      {
+        "desiredSpeed": 100,
+        "desiredSteer": 27.2,
+        "time": 40,
+        "actualSpeed": 132.6750674742083,
+        "actualSteer": 13.409876920632223,
+        "actualSpeedPWM": "1389",
+        "actualSteerPWM": "1914"
+      }
+    ],
+    "backward": [
+      {
+        "desiredSpeed": -100,
+        "desiredSteer": 0.0,
+        "time": 40,
+        "actualSpeed": -111.25,
+        "actualSpeedPWM": "1593",
+        "actualSteerPWM": "1566"
+      },
+      {
+        "desiredSpeed": -200,
+        "desiredSteer": 0.0,
+        "time": 35,
+        "actualSpeed": -202.85714285714286,
+        "actualSpeedPWM": "1611",
+        "actualSteerPWM": "1566"
+      },
+      {
+        "desiredSpeed": -300,
+        "desiredSteer": 0.0,
+        "time": 30,
+        "actualSpeed": -366.6666666666667,
+        "actualSpeedPWM": "1635",
+        "actualSteerPWM": "1566"
+      },
+      {
+        "desiredSpeed": -400,
+        "desiredSteer": 0.0,
+        "time": 25,
+        "actualSpeed": -438.0,
+        "actualSpeedPWM": "1643",
+        "actualSteerPWM": "1566"
+      },
+      {
+        "desiredSpeed": -500,
+        "desiredSteer": 0.0,
+        "time": 20,
+        "actualSpeed": -602.5,
+        "actualSpeedPWM": "1661",
+        "actualSteerPWM": "1566"
+      }
+    ],
+    "zero": [
+      {
+        "desiredSpeed": 350,
+        "desiredSteer": 3.37002508016248,
+        "time": 30,
+        "actualSpeed": 0,
+        "actualSteer": 0.0,
+        "actualSpeedPWM": 1491,
+        "actualSteerPWM": "1566"
+      }
+    ]
+  },
+  "testRun": {
+    "speed": 350,
+    "steer": 0,
+    "time": 30
+  },
+  "completion": {
+    "forward": false,
+    "left": true,
+    "right": true,
+    "backward": true,
+    "testRun": true
+  },
+  "derived": {
+    "maxAngleLeft": 18.21555235610617,
+    "maxAngleRight": 15.515036856049601,
+    "steeringOffset": 3.37002508016248,
+    "zeroOffsetSplineData": {
+      "points": [
+        [
+          -8.085058371513137,
+          -10.0
+        ],
+        [
+          -4.0313523349002764,
+          -5.0
+        ],
+        [
+          0.831961890460202,
+          5.0
+        ],
+        [
+          5.5867683549777185,
+          10.0
+        ]
+      ],
+      "spline": {
+        "knots": [
+          -8.085058371513137,
+          -4.0313523349002764,
+          0.831961890460202,
+          5.5867683549777185
+        ],
+        "coefficients": [
+          [
+            -0.01438893333157,
+            0.27890472318102816,
+            0.3392880735636223,
+            -10.0
+          ],
+          [
+            -0.014388933331570007,
+            0.10391920546121194,
+            1.8911437440605232,
+            -5.0
+          ],
+          [
+            -0.014388933331569957,
+            -0.10601450701635169,
+            1.880953634200991,
+            5.0
+          ]
+        ],
+        "n_segments": 3
+      },
+      "error": 7.888609052210118e-31
+    }
+  }
+}
